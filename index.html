@@ -40,7 +40,18 @@ nav div{gap:13px}
 .gallery{grid-template-columns:repeat(2,1fr)}
 .hero{min-height:65vh}
 }
-</style>
+.hero{gap:40px}
+.hero-content{flex:1}
+.hero-photo{
+  width:min(38%,360px);
+  aspect-ratio:3/4;
+  object-fit:cover;
+  border:1px solid #333;
+}
+@media(max-width:650px){
+  .hero{flex-direction:column;justify-content:center;gap:20px;padding:40px 0}
+  .hero-photo{width:min(75%,280px);order:-1}
+}</style>
 </head>
 <body>
 <header>
@@ -63,7 +74,7 @@ nav div{gap:13px}
 <p class="lead">光と時間がつくる、かけがえのない瞬間を写真に。</p>
 <a class="btn" href="#gallery">VIEW GALLERY ↗</a>
 </div>
-</div>
+<img class="hero-photo" src="DSC_5251.jpeg" alt="鬼塚 昭成のプロフィール写真"></div>
 
 <section id="profile">
 <div class="section-label">PROFILE</div>
